@@ -1,0 +1,590 @@
+{
+  "gho_base": "https://ghoapi.azureedge.net/api/",
+  "wb_base": "https://api.worldbank.org/v2/",
+  "who_gho": {
+    "downloaded_utc": "2026-12-01T01:36:58+00:00",
+    "SDGHIV": {
+      "label": "New HIV infections (per 1000 uninfected population)",
+      "rows": 15654,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        1990,
+        2025
+      ],
+      "sha256": "1e853d589db69f3e6818d939ba19f59621f2d45f29088bdae1553f17fb2aac77"
+    },
+    "HIV_0000000026": {
+      "label": "Number of new HIV infections",
+      "rows": 3792,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "4b6161882315844ca46fbee58686adef2ddde495f67eccee4af1f37d4a75a800"
+    },
+    "HIV_0000000001": {
+      "label": "Estimated number of people (all ages) living with HIV",
+      "rows": 3892,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "10f4603b4af4123c1e02291ad866863d3b8ab5e6ef3ad4416ba2c78eb4df5eb4"
+    },
+    "MDG_0000000029": {
+      "label": "Prevalence of HIV among adults aged 15 to 49 (%)",
+      "rows": 3892,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "5e77b1f7384532ecc318a5338e29a2b6f8a0b1bac3586502ab45e31a5188d1a1"
+    },
+    "GHED_CHEGDP_SHA2011": {
+      "label": "Current health expenditure (CHE) as % of GDP",
+      "rows": 4852,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "863c84c337fd7fb3439b0cdfe5c94be8e52217091802138685ac9d38ab21a339"
+    },
+    "GHED_OOPSCHE_SHA2011": {
+      "label": "Out-of-pocket expenditure as % of CHE",
+      "rows": 4852,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "9a746b5b88402cdfde976c865ae497cdf64d8d4dbcd6b49b0aeb6d60ed09c4ec"
+    },
+    "GHED_GGHE-DGDP_SHA2011": {
+      "label": "Domestic general government health expenditure as % of GDP",
+      "rows": 4852,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "715c83edeb699d26d953f40123e26bb3e140707e8a6ae65951cdef2697c1221e"
+    },
+    "GHED_GGHE-DCHE_SHA2011": {
+      "label": "Domestic general government health expenditure as % of CHE",
+      "rows": 4852,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "0e22269938d353c9cdf6343594f7b5fb154bbe967967fa6cf5c47f5e2fd4668b"
+    },
+    "GHED_EXTCHE_SHA2011": {
+      "label": "External health expenditure as % of CHE",
+      "rows": 4851,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "5e730a86bb243827c1654aabe3704fa4b637ab10082d8f3cb3db1fef1a3a4704"
+    },
+    "GHED_CHE_pc_US_SHA2011": {
+      "label": "CHE per capita in US$",
+      "rows": 4849,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "949f173aca3d42e5d800e34bdb55ec3cc29232c0f06788349b0ff64440c4f0a5"
+    },
+    "GHED_GGHE-D_pc_US_SHA2011": {
+      "label": "Domestic general government health expenditure per capita in US$",
+      "rows": 4849,
+      "record_dates": [
+        "2025-12-05",
+        "2026-01-12",
+        "2026-04-10"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "b8dc43dc7b35038b1d02eb77cb94c0d50cdc4b19eb2efb3882389b0ae7b2abcd"
+    },
+    "UHC_INDEX_REPORTED": {
+      "label": "UHC Service Coverage Index (SDG 3.8.1)",
+      "rows": 5160,
+      "record_dates": [
+        "2025-12-05"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "4a7486ceb966d51c4d6cc4b0523f81540af6cf1deae289eab67de03c762e6753"
+    },
+    "UHC_SCI_INFECT": {
+      "label": "UHC Service Coverage sub-index on infectious diseases",
+      "rows": 5160,
+      "record_dates": [
+        "2025-12-05"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "d88d5330393557f46862d9b6fa4fa09295d8beb63fcca0386920f39b981d6f6f"
+    },
+    "UHC_SCI_RMNCH": {
+      "label": "UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",
+      "rows": 5160,
+      "record_dates": [
+        "2025-12-05"
+      ],
+      "years": [
+        2000,
+        2023
+      ],
+      "sha256": "84145a3e6cd8d954d355f6b6e1548ca8f8189219eb474715ef0cd6626b15a524"
+    },
+    "HIV_ARTCOVERAGE": {
+      "label": "Estimated ART coverage among people living with HIV (%)",
+      "rows": 3848,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "a76cf50b24eca2695ebbd5c2cd545cc9d7a212ca7dca077f32c8e703dd5acb7f"
+    },
+    "TB_1": {
+      "label": "Tuberculosis treatment coverage (%)",
+      "rows": 5166,
+      "record_dates": [
+        "2026-11-11"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "205e4b339bad1db160672c6af5b29fdc2d073b54d897761da09c363c95949edd"
+    },
+    "WSH_SANITATION_BASIC": {
+      "label": "Population using at least basic sanitation services (%)",
+      "rows": 14697,
+      "record_dates": [
+        "2026-01-23"
+      ],
+      "years": [
+        2000,
+        2024
+      ],
+      "sha256": "0d165cbb38a7c871fcac1e414eed8a68510a5d92367bad12b34dfdc6909053c6"
+    },
+    "MALARIA_ITN_USE": {
+      "label": "Population in malaria-endemic areas who slept under an ITN (%)",
+      "rows": 1000,
+      "record_dates": [
+        "2026-01-23"
+      ],
+      "years": [
+        2000,
+        2024
+      ],
+      "sha256": "cd1c113bc5e97277f5dcbe56e91f70f5373b517bd1084571b4e8c26fe483282d"
+    },
+    "HIV_0000000020": {
+      "label": "Estimated number of pregnant women living with HIV",
+      "rows": 1498,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2010,
+        2025
+      ],
+      "sha256": "a8957df9fa9b3a6595fe354c7c8ed19fdc9301ae30ec95f77fdef4be90a64b3a"
+    },
+    "HIV_0000000021": {
+      "label": "Pregnant women living with HIV needing ARVs for PMTCT (number)",
+      "rows": 1577,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2010,
+        2025
+      ],
+      "sha256": "b73725be3458ded0f4695fc4a101da214c00884c258b5343ee5ffed685f163dd"
+    },
+    "HIV_0000000016": {
+      "label": "Pregnant women living with HIV who received ARVs for PMTCT (number)",
+      "rows": 1936,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2010,
+        2025
+      ],
+      "sha256": "1d61c719a0e849bf16de9f3f969b6ea83014aee4ee96e3d26495847f2ac80566"
+    },
+    "HIV_STATUSKNOWNHIV": {
+      "label": "% of people living with HIV who know their status",
+      "rows": 1457,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2015,
+        2025
+      ],
+      "sha256": "f25c3fb79ac15da01657d2163c5c51737cd2805712d9811b30e80af21da7aaf6"
+    },
+    "HIV_STATUSKNOWNART": {
+      "label": "% of people who know their status receiving ART",
+      "rows": 1454,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2015,
+        2025
+      ],
+      "sha256": "8e0102689e656b88cad0243e5327bd2879b809ac36888be6f339f1f374df8f51"
+    },
+    "HIV_VIRALLOADSUPPRESSED": {
+      "label": "% of people living with HIV with suppressed viral load",
+      "rows": 900,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2015,
+        2025
+      ],
+      "sha256": "184bfccebb54e5ec2d30c9c270af65eb987835cd08e6ac4364fdc79da4e1e510"
+    },
+    "HIV_0000000009": {
+      "label": "Reported number of people receiving ART",
+      "rows": 3848,
+      "record_dates": [
+        "2026-07-31"
+      ],
+      "years": [
+        2000,
+        2025
+      ],
+      "sha256": "14d54c19e75cfddd2b792349ec4b265fb76aa411bc599fc3439d2512aea9a848"
+    },
+    "HIV_0000000027": {
+      "label": "HIV tests performed where results were received (number)",
+      "rows": 2328,
+      "record_dates": [
+        "2024-09-20",
+        "2025-08-07"
+      ],
+      "years": [
+        2022,
+        2024
+      ],
+      "sha256": "7a9a52d65167cb23e9a2cd3195fff65f3cae98003eb36099921ade20340752b0"
+    },
+    "HIV_CONDOMUSE_PERCENT": {
+      "label": "Condom use at last high-risk sex (%)",
+      "rows": 83,
+      "record_dates": [
+        "2025-03-20"
+      ],
+      "years": [
+        2000,
+        2022
+      ],
+      "sha256": "503ef57cd7534457ed1b65de82500bad1f6b823c8bc2942def8c82ccff6c7b9a"
+    },
+    "HIV_NSP_COVERAGE_RATE": {
+      "label": "NSP coverage among PWID per year (rate)",
+      "rows": 78,
+      "record_dates": [
+        "2025-07-22"
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "sha256": "03ce5721849cd650d065b0ec86fd1132ff63880a176f869e1e90d7e6f66b0608"
+    },
+    "HIV_OAMT_COVERAGE_PERCENT": {
+      "label": "Coverage of opioid agonist maintenance therapy (%)",
+      "rows": 67,
+      "record_dates": [
+        "2025-07-22",
+        "2025-08-21"
+      ],
+      "years": [
+        2020,
+        2024
+      ],
+      "sha256": "98e3791961952124b4ecb2c450166278f957be5faaf4205a1c3382c63b46247d"
+    },
+    "WHS4_154": {
+      "label": "Antenatal care coverage, at least four visits (%)",
+      "rows": 1166,
+      "record_dates": [
+        "2025-09-26"
+      ],
+      "years": [
+        1990,
+        2024
+      ],
+      "sha256": "b168eec9274463e75cbc4c522bdd8b05ce5d0d59f0589ac4e2668ca3287d3e3b"
+    },
+    "ANC_ATLEAST1VISIT_PERCENT": {
+      "label": "Antenatal care coverage, at least one visit (%)",
+      "rows": 210,
+      "record_dates": [
+        "2025-03-20"
+      ],
+      "years": [
+        2014,
+        2023
+      ],
+      "sha256": "c2b80a2fd562b0a7aaf0983f0ed5373a604655b528b22fccdc828cfda967554a"
+    },
+    "PerctestedANC": {
+      "label": "ANC attendees tested for syphilis (%)",
+      "rows": 1042,
+      "record_dates": [
+        "2022-12-21",
+        "2023-07-17",
+        "2023-07-21",
+        "2024-07-22",
+        "2025-07-10"
+      ],
+      "years": [
+        2006,
+        2024
+      ],
+      "sha256": "d9c6df0a3d52d74b59b0bf3e706931740a1d63b4561e6bd5c5c6df16576d796a"
+    },
+    "DEVICES00": {
+      "label": "Hospitals per 100 000 population (all)",
+      "rows": 137,
+      "record_dates": [
+        "2015-03-31",
+        "2016-01-28"
+      ],
+      "years": [
+        2013,
+        2014
+      ],
+      "sha256": "0692a93d681f8c71921b92d929623b1720468404ce6c4ade90067308e9a0dc20"
+    },
+    "DEVICES01": {
+      "label": "Health posts per 100 000 population",
+      "rows": 222,
+      "record_dates": [
+        "2013-06-11",
+        "2014-03-03"
+      ],
+      "years": [
+        2010,
+        2013
+      ],
+      "sha256": "56c2b5f6acbfbdf1af184150ef0f2ea090c2695f41c19842abb905ed7922abde"
+    },
+    "DEVICES02": {
+      "label": "Health centres per 100 000 population",
+      "rows": 219,
+      "record_dates": [
+        "2013-06-11",
+        "2014-03-03",
+        "2016-01-28"
+      ],
+      "years": [
+        2010,
+        2014
+      ],
+      "sha256": "428e88167a280994802b03acffe8b212a0773d34effadf9ac016be0d18b75c4a"
+    },
+    "DEVICES03": {
+      "label": "District/rural hospitals per 100 000 population",
+      "rows": 244,
+      "record_dates": [
+        "2013-06-11",
+        "2014-03-03",
+        "2016-01-28"
+      ],
+      "years": [
+        2010,
+        2014
+      ],
+      "sha256": "c6cbab19fbb4c4ba3075aad0e104c1fcf29d6abda327dc08c1f66d6ff3df30a9"
+    },
+    "DEVICES04": {
+      "label": "Provincial hospitals per 100 000 population",
+      "rows": 251,
+      "record_dates": [
+        "2013-06-11",
+        "2014-03-03",
+        "2016-01-28"
+      ],
+      "years": [
+        2010,
+        2014
+      ],
+      "sha256": "1ece66925555136215251010b5c78580c0ae4573406c782c6271a198b77afceb"
+    },
+    "DEVICES05": {
+      "label": "Specialized hospitals per 100 000 population",
+      "rows": 252,
+      "record_dates": [
+        "2013-06-11",
+        "2014-03-03",
+        "2016-01-28"
+      ],
+      "years": [
+        2010,
+        2014
+      ],
+      "sha256": "f8d4e51b5527bf8c815fbf2843b1266349b2bf2f2de2616672a9969904a117f5"
+    }
+  },
+  "worldbank": {
+    "downloaded_utc": "2026-12-01T01:36:58+00:00",
+    "countries": {
+      "rows": 296,
+      "sha256": "a098598e903ccd15891fcdab4f183a8ce3905695d341e815d70eb6f5107d2e8a"
+    },
+    "SP.POP.TOTL": {
+      "label": "Population, total",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "6323e0768c8a9bd6b138255a0966ffaa2faa0bae74b74de0693d4ce92eab604b"
+    },
+    "SP.POP.1564.TO": {
+      "label": "Population ages 15-64, total",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "6e14646c535766b5c6c8da136978ae695f25854ea7e492619687f1f50e033f47"
+    },
+    "NY.GDP.PCAP.PP.KD": {
+      "label": "GDP per capita, PPP (constant 2021 international $)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "5b6e2b2aa715ee0caf0ce53d57a22380442e3804d703b919366157952b88527e"
+    },
+    "SH.HIV.INCD.ZS": {
+      "label": "Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "d8798cff751afc29e4b95ed242d25fc4e81fd3911ce3b08cb295edfd813c4367"
+    },
+    "SH.HIV.INCD.TL.P3": {
+      "label": "Incidence of HIV, all ages (per 1,000 uninfected population)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "75dc51aedb4391ae334d0552c70bb13ec98cc46c482ab7fc9fd8fcf1cb12e0a9"
+    },
+    "SH.HIV.INCD": {
+      "label": "Adults (ages 15-49) newly infected with HIV",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "571057651f0d9a360b53bc579e2410dc7b3db9bf1a1ca97bb41b7ed16c9d9570"
+    },
+    "SH.HIV.INCD.TL": {
+      "label": "Adults and children newly infected with HIV",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "dad8e31e14a0e1c5f44c61002b9b4f79593fa4bfb1cb7df5a428b08bcdc9bf97"
+    },
+    "SH.DYN.AIDS.ZS": {
+      "label": "Prevalence of HIV, total (% of population ages 15-49)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "50ad04e1f02fb14d1d3f12ec854abe270b2b8affa3434a364d2f73eab0425f3b"
+    },
+    "SH.HIV.ARTC.ZS": {
+      "label": "Antiretroviral therapy coverage (% of people living with HIV)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "1f1b89c2b6f04a3d957c1da73466ae28c6da488c490e05a9ae17f5a1e444286c"
+    },
+    "SH.HIV.PMTC.ZS": {
+      "label": "Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "46f3f4acbd5f7e10b9ae1845eb339bd06bb63e727ebab9572ae4b8a19c184ae0"
+    },
+    "SH.XPD.CHEX.PP.CD": {
+      "label": "Current health expenditure per capita, PPP (current international $)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "1706b6c69fa7c71119f32769fe617e0fbdd5ebe24bee5590a015b74ce21fb76f"
+    },
+    "SH.XPD.GHED.PP.CD": {
+      "label": "Domestic general government health expenditure per capita, PPP (current international $)",
+      "rows": 9576,
+      "last_updated": "2026-11-11",
+      "sha256": "222af18da4523ae6df63510441452d370fddf94aab9a134bf53d2b0bbde529e7"
+    }
+  },
+  "unaids_base": "https://aidsinfo.unaids.org/public/documents/",
+  "unaids": {
+    "downloaded_utc": "2026-12-01T01:45:47+00:00",
+    "Estimates_2026_en.zip": {
+      "label": "UNAIDS HIV estimates 1990 to 2025, unrounded, 2026 round",
+      "url": "https://aidsinfo.unaids.org/public/documents/Estimates_2026_en.zip",
+      "last_modified": "Mon, 23 Nov 2026 14:58:33 GMT",
+      "bytes": 23287546,
+      "sha256": "4db5ae92358aff2a8ac4d318c5b2eaffd89d33c94e707fa3a4db14dcfe8c56e5"
+    },
+    "GAM_2026_en.zip": {
+      "label": "Global AIDS Monitoring country-reported programme data, 2026 release",
+      "url": "https://aidsinfo.unaids.org/public/documents/GAM_2026_en.zip",
+      "last_modified": "Mon, 23 Nov 2026 14:58:34 GMT",
+      "bytes": 1303235,
+      "sha256": "16acd0ed034908d397fa3cbf3e64e1ae7621f58f72ec4ce0ec53591df58b9966"
+    }
+  }
+}

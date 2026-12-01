@@ -1,0 +1,74 @@
+column,label,indicator,subgroup_used,source,country_years,countries,first_year,last_year,censored_set_missing,records_not_selected,min,max
+iso3,ISO 3166-1 alpha-3 country code (merge key for every source),,,,,,,,,,,
+country,Country name as given by the World Bank,,,,,,,,,,,
+who_region,WHO region (ParentLocation in the GHO),,,,,,,,,,,
+wb_region,World Bank region,,,,,,,,,,,
+income_group,"World Bank income group, current classification at download (not year-specific)",,,,,,,,,,,
+year,Calendar year,,,,,,,,,,,
+anc1,"Antenatal care coverage, at least one visit (%)",ANC_ATLEAST1VISIT_PERCENT,,WHO GHO 2025-03-20,210.0,111.0,2014.0,2023.0,0.0,0.0,31.1,100.0
+anc4,"Antenatal care coverage, at least four visits (%)",WHS4_154,,WHO GHO 2025-09-26,1009.0,165.0,2000.0,2024.0,0.0,24.0,6.3,100.0
+anc_hiv_test,HIV testing in pregnant women (%) (UNAIDS),ANC_TESTING,Total,UNAIDS estimates 2026 (unrounded),903.0,86.0,2010.0,2025.0,0.0,0.0,0.8293023255813954,142.15845525572243
+anc_syph_test,Antenatal care attendees tested for syphilis (%),PerctestedANC,,WHO GHO 2022-12-21; WHO GHO 2023-07-17; WHO GHO 2023-07-21; WHO GHO 2024-07-22; WHO GHO 2025-07-10,1028.0,139.0,2006.0,2024.0,0.0,14.0,0.1,100.0
+art_cov,"ART coverage (%), 100 x people receiving ART / people living with HIV, both UNAIDS 2026 estimates, unrounded",PEOPLE_RECEIVING_ART / PLWH,All ages,derived: 100 * on_art,2249.0,144.0,2010.0,2025.0,0.0,0.0,0.944136125966889,98.32622252157095
+art_cov_wb,"ART coverage (% of people living with HIV), as republished by the World Bank",SH.HIV.ARTC.ZS,,World Bank WDI 2026-11-11,3507.0,144.0,2000.0,2024.0,0.0,0.0,0.0,98.0
+art_cov_who,"ART coverage among people living with HIV (%), rounded (WHO)",HIV_ARTCOVERAGE,,WHO GHO 2026-07-31,3664.0,145.0,2000.0,2025.0,2.0,0.0,0.0,97.0
+art_cov_who_cens,censor flag of art_cov_who,HIV_ARTCOVERAGE,,WHO GHO 2026-07-31,2.0,2.0,2024.0,2025.0,,,,
+che_gdp,"Current health expenditure, % of GDP",GHED_CHEGDP_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4588.0,195.0,2000.0,2023.0,0.0,0.0,1.22260201,79.73292542
+che_pc_ppp,"Current health expenditure per capita, PPP, current international $",SH.XPD.CHEX.PP.CD,,World Bank WDI 2026-11-11,4561.0,193.0,2000.0,2024.0,0.0,0.0,6.10639341351946,13473.1932166645
+che_pc_usd,"Current health expenditure per capita, US$",GHED_CHE_pc_US_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4585.0,195.0,2000.0,2023.0,0.0,0.0,4.17578602,13473.19335938
+condom_use,"Condom use at last high-risk sex, adults 15-49 (%), country-reported",CONDOM_USE,All sexes Adults (15-49),UNAIDS GAM 2026,91.0,60.0,2000.0,2024.0,0.0,0.0,6.6,84.8
+dens_hcentre,Health centres per 100 000 population,DEVICES02,,WHO GHO 2013-06-11; WHO GHO 2014-03-03; WHO GHO 2016-01-28,219.0,112.0,2010.0,2014.0,0.0,0.0,0.0,144.66
+dens_hosp,Hospitals per 100 000 population (all),DEVICES00,,WHO GHO 2015-03-31; WHO GHO 2016-01-28,137.0,137.0,2013.0,2014.0,0.0,0.0,0.0,56.44695
+dens_hosp_dist,District or rural hospitals per 100 000 population,DEVICES03,,WHO GHO 2013-06-11; WHO GHO 2014-03-03; WHO GHO 2016-01-28,244.0,125.0,2010.0,2014.0,0.0,0.0,0.0,28.84
+dens_hosp_prov,Provincial hospitals per 100 000 population,DEVICES04,,WHO GHO 2013-06-11; WHO GHO 2014-03-03; WHO GHO 2016-01-28,251.0,128.0,2010.0,2014.0,0.0,0.0,0.0,11.3
+dens_hosp_spec,Specialised hospitals per 100 000 population,DEVICES05,,WHO GHO 2013-06-11; WHO GHO 2014-03-03; WHO GHO 2016-01-28,252.0,128.0,2010.0,2014.0,0.0,0.0,0.0,222.07
+dens_hpost,Health posts per 100 000 population,DEVICES01,,WHO GHO 2013-06-11; WHO GHO 2014-03-03,222.0,111.0,2010.0,2013.0,0.0,0.0,0.0,278.04
+ext_che,"External health expenditure, % of current health expenditure",GHED_EXTCHE_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4587.0,195.0,2000.0,2023.0,0.0,0.0,0.0,81.58046722
+gdp_pc_ppp,"GDP per capita, PPP, constant 2021 international $",NY.GDP.PCAP.PP.KD,,World Bank WDI 2026-11-11,5101.0,199.0,2000.0,2025.0,0.0,0.0,702.850071117661,174569.523171267
+gghe_che,"Domestic general government health expenditure, % of current health expenditure",GHED_GGHE-DCHE_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4588.0,195.0,2000.0,2023.0,0.0,0.0,0.78598934,99.87667084
+gghe_gdp,"Domestic general government health expenditure, % of GDP",GHED_GGHE-DGDP_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4588.0,195.0,2000.0,2023.0,0.0,0.0,0.06221032,42.50036621
+gghe_pc_ppp,"Domestic general government health expenditure per capita, PPP, current international $",SH.XPD.GHED.PP.CD,,World Bank WDI 2026-11-11,4546.0,193.0,2000.0,2024.0,0.0,0.0,0.259136637916028,8393.72749463871
+gghe_pc_usd,"Domestic general government health expenditure per capita, US$",GHED_GGHE-D_pc_US_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4585.0,195.0,2000.0,2023.0,0.0,0.0,0.14892995,7936.66082552
+hiv_spend_dompub,"HIV expenditure, domestic public, US$ (country-reported)",DOMESTIC_SPENDING_FUND_SOURCE,Domestic Public,UNAIDS GAM 2026,1638.0,174.0,2002.0,2025.0,0.0,0.0,0.0,1930462155.04127
+hiv_spend_intl,"HIV expenditure, international sources, US$ (country-reported)",DOMESTIC_SPENDING_FUND_SOURCE,International,UNAIDS GAM 2026,1557.0,164.0,2002.0,2025.0,0.0,0.0,0.0,969363394.531766
+hiv_spend_total,"HIV expenditure, all sources, US$ (country-reported)",DOMESTIC_SPENDING_FUND_SOURCE,Total,UNAIDS GAM 2026,1683.0,176.0,2002.0,2025.0,0.0,0.0,0.0,2553936706.56382
+hiv_tests,"HIV tests performed (number, country-reported)",HIV_TESTS_VOL,Total,UNAIDS GAM 2026,537.0,154.0,2019.0,2025.0,0.0,0.0,196.0,276825600.0
+inc,"New HIV infections per 1000 uninfected population, all ages, unrounded (UNAIDS)",HIV_INCIDENCE,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,0.0,0.0,0.00156,22.65258
+inc1549,"New HIV infections per 1000 uninfected population, ages 15-49, unrounded (UNAIDS)",HIV_INCIDENCE,Adults (15-49) estimate,UNAIDS estimates 2026 (unrounded),3584.0,141.0,2000.0,2025.0,0.0,0.0,0.0030877333084893,41.56018636771508
+inc1549_hi,upper bound of inc1549,HIV_INCIDENCE,Adults (15-49) estimate,UNAIDS estimates 2026 (unrounded),3584.0,141.0,2000.0,2025.0,,,,
+inc1549_lo,lower bound of inc1549,HIV_INCIDENCE,Adults (15-49) estimate,UNAIDS estimates 2026 (unrounded),3584.0,141.0,2000.0,2025.0,,,,
+inc1549_wb,"HIV incidence per 1000 uninfected, ages 15-49, as republished by the World Bank",SH.HIV.INCD.ZS,,World Bank WDI 2026-11-11,3613.0,146.0,2000.0,2024.0,0.0,0.0,0.01,44.1
+inc_f1549,"As inc1549, women",HIV_INCIDENCE,Females Adults (15-49) estimate,UNAIDS estimates 2026 (unrounded),3558.0,140.0,2000.0,2025.0,0.0,0.0,0.0009822303854787,50.67309298862986
+inc_hi,upper bound of inc,HIV_INCIDENCE,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,,,,
+inc_lo,lower bound of inc,HIV_INCIDENCE,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,,,,
+inc_m1549,"As inc1549, men",HIV_INCIDENCE,Males Adults (15-49) estimate,UNAIDS estimates 2026 (unrounded),3558.0,140.0,2000.0,2025.0,0.0,0.0,0.0046509621902365,32.185259637273084
+inc_wb,"HIV incidence per 1000 uninfected, all ages, as republished by the World Bank",SH.HIV.INCD.TL.P3,,World Bank WDI 2026-11-11,3614.0,147.0,2000.0,2024.0,0.0,0.0,0.01,23.9
+inc_who,"New HIV infections per 1000 uninfected population, all ages, rounded (WHO)",SDGHIV,SEX_BTSX,WHO GHO 2026-07-31,2160.0,95.0,2000.0,2025.0,1450.0,0.0,0.1,22.7
+inc_who_cens,censor flag of inc_who,SDGHIV,SEX_BTSX,WHO GHO 2026-07-31,1450.0,75.0,2000.0,2025.0,,,,
+itn_use,Population in malaria-endemic areas sleeping under an ITN (%),MALARIA_ITN_USE,,WHO GHO 2026-01-23,1000.0,40.0,2000.0,2024.0,0.0,0.0,1.92,83.09
+know_on_art,% of people who know their status who are on ART (UNAIDS),PERCENT_KNOW_STATUS_ON_ART,All ages estimate,UNAIDS estimates 2026 (unrounded),1368.0,138.0,2015.0,2025.0,0.0,0.0,17.468556598123378,100.0
+know_status,% of people living with HIV who know their status (UNAIDS),PLHIV_KNOWLEDGE_OF_STATUS,All ages estimate,UNAIDS estimates 2026 (unrounded),1371.0,138.0,2015.0,2025.0,0.0,0.0,3.2722828428664763,100.0
+mtct_rate,Mother-to-child transmission rate (%) (UNAIDS),MTCT_RATE,estimate,UNAIDS estimates 2026 (unrounded),1355.0,85.0,2010.0,2025.0,0.0,0.0,0.9378,106.05264
+newinf,"Number of new HIV infections, all ages, unrounded (UNAIDS)",NEW_INFECTIONS,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,0.0,0.0,1.56456,531356.2324
+newinf_hi,upper bound of newinf,NEW_INFECTIONS,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,,,,
+newinf_lo,lower bound of newinf,NEW_INFECTIONS,All ages estimate,UNAIDS estimates 2026 (unrounded),3585.0,141.0,2000.0,2025.0,,,,
+newinf_who,"Number of new HIV infections, rounded (WHO)",HIV_0000000026,,WHO GHO 2026-07-31,2381.0,106.0,2000.0,2025.0,1229.0,0.0,500.0,530000.0
+newinf_who_cens,censor flag of newinf_who,HIV_0000000026,,WHO GHO 2026-07-31,1229.0,66.0,2000.0,2025.0,,,,
+on_art,"People receiving ART, all ages (UNAIDS)",PEOPLE_RECEIVING_ART,All ages,UNAIDS estimates 2026 (unrounded),2251.0,144.0,2010.0,2025.0,0.0,0.0,2.0,6126381.0
+oop_che,"Out-of-pocket expenditure, % of current health expenditure",GHED_OOPSCHE_SHA2011,,WHO GHO 2025-12-05; WHO GHO 2026-01-12; WHO GHO 2026-04-10,4588.0,195.0,2000.0,2023.0,0.0,0.0,0.04458594,87.90393829
+plhiv,"People living with HIV, all ages (UNAIDS)",PLWH,All ages estimate,UNAIDS estimates 2026 (unrounded),3684.0,144.0,2000.0,2025.0,0.0,0.0,13.79189,7551180.744
+plhiv_who,"People living with HIV, all ages (WHO)",HIV_0000000001,,WHO GHO 2026-07-31,3415.0,141.0,2000.0,2025.0,295.0,0.0,500.0,7600000.0
+plhiv_who_cens,censor flag of plhiv_who,HIV_0000000001,,WHO GHO 2026-07-31,295.0,22.0,2000.0,2025.0,,,,
+pmtct_cov,% of pregnant women living with HIV receiving ARVs for PMTCT (UNAIDS),COVERAGE_MOTHERS_RECEIVING_ARV,estimate,UNAIDS estimates 2026 (unrounded),1354.0,87.0,2010.0,2025.0,0.0,0.0,0.0,169.8867
+pmtct_cov_wb,"ART coverage for PMTCT (% of pregnant women living with HIV), as republished by the World Bank",SH.HIV.PMTC.ZS,,World Bank WDI 2026-11-11,2031.0,85.0,2000.0,2024.0,0.0,0.0,0.0,100.0
+pop,"Population, total",SP.POP.TOTL,,World Bank WDI 2026-11-11,5642.0,217.0,2000.0,2025.0,0.0,0.0,9492.0,1463865525.0
+pop1564,Population ages 15-64,SP.POP.1564.TO,,World Bank WDI 2026-11-11,5642.0,217.0,2000.0,2025.0,0.0,0.0,5513.0,1001696269.0
+prep_users,"People receiving PrEP (number, country-reported)",PEOPLE_ON_PREP,Total,UNAIDS GAM 2026,547.0,133.0,2018.0,2025.0,0.0,3.0,0.0,882841.0
+prev1549_who,"HIV prevalence, adults 15-49 (%) (WHO)",MDG_0000000029,,WHO GHO 2026-07-31,2905.0,123.0,2000.0,2025.0,805.0,0.0,0.1,30.6
+prev1549_who_cens,censor flag of prev1549_who,MDG_0000000029,,WHO GHO 2026-07-31,805.0,52.0,2000.0,2025.0,,,,
+sanit_basic,Population using at least basic sanitation (%),WSH_SANITATION_BASIC,RESIDENCEAREATYPE_TOTL,WHO GHO 2026-01-23,5141.0,213.0,2000.0,2024.0,0.0,0.0,2.965766324,100.0
+tb_tx_cov,Tuberculosis treatment coverage (%),TB_1,,WHO GHO 2026-11-11,4880.0,196.0,2000.0,2025.0,0.0,0.0,0.0,260.0
+uhc_infect,"UHC service coverage sub-index, infectious diseases",UHC_SCI_INFECT,,WHO GHO 2025-12-05,4680.0,195.0,2000.0,2023.0,0.0,0.0,2.0,100.0
+uhc_rmnch,"UHC service coverage sub-index, reproductive, maternal, newborn and child health",UHC_SCI_RMNCH,,WHO GHO 2025-12-05,4680.0,195.0,2000.0,2023.0,0.0,0.0,11.0,92.0
+uhc_sci,UHC service coverage index (SDG 3.8.1),UHC_INDEX_REPORTED,,WHO GHO 2025-12-05,4680.0,195.0,2000.0,2023.0,0.0,0.0,13.0,92.0
+vls_on_art,% of people on ART with suppressed viral load (UNAIDS),PERCENT_ON_ART_VL_SUPPRESSED,All ages estimate,UNAIDS estimates 2026 (unrounded),815.0,122.0,2015.0,2025.0,0.0,0.0,32.68025078354232,100.0

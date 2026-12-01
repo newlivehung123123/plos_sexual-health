@@ -1,0 +1,8 @@
+# The UNAIDS terms of use do not allow the two UNAIDS files to be redistributed
+# in full. python code/01_extract.py --sources unaids downloads them again.
+data/raw/unaids/
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
